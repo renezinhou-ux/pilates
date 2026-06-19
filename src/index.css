@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  
+  /* Precision Editorial Aesthetic Verde-água (Mint/Teal) colors */
+  --color-brand-green-light: #F7FBF9;
+  --color-brand-green-medium: #80CBC4;
+  --color-brand-green: #66b1a8;
+  --color-brand-green-dark: #2C3E3B;
+  
+  /* Lilás/Lavanda complementar */
+  --color-brand-lilac-light: #EBF5F3;
+  --color-brand-lilac-medium: #c2b5e2;
+  --color-brand-lilac: #80CBC4;
+  --color-brand-lilac-dark: #2C3E3B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-brand-green-light);
+    color: #2C3E3B;
+    overflow-x: hidden;
+  }
+}
